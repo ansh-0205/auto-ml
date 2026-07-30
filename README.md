@@ -46,7 +46,7 @@ Unlike conventional AutoML systems that rely heavily on trial-and-error searches
 Clone the Repository
 
 ```bash
-https://github.com/Ris15hab/AutoML.git
+https://github.com/ansh-0205/auto-ml.git
 cd AutoML-MetaDataset
 ```
 
